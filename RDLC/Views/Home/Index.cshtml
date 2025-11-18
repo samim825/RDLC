@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model List<Employee>
+
+<h2>Employee List</h2>
+
+<div class="d-flex justify-content-end">
+    <a href="/Home/DownloadPdf" class="btn btn-primary mb-3">Download as PDF</a>
+
+</div>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Position</th>
+            <th>Address (Bangla)</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.Name</td>
+                <td>@emp.Position</td>
+                <td>@emp.AddressBangla</td>
+            </tr>
+        }
+    </tbody>
+</table>
+

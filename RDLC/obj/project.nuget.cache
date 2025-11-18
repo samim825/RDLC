@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "JpK82BxOg8Y=",
+  "success": true,
+  "projectFilePath": "D:\\Project\\RDLC\\RDLC\\RDLC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.3.4\\microsoft.codeanalysis.analyzers.3.3.4.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\microsoft.codeanalysis.common\\4.8.0\\microsoft.codeanalysis.common.4.8.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\microsoft.codeanalysis.visualbasic\\4.8.0\\microsoft.codeanalysis.visualbasic.4.8.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.0\\microsoft.win32.systemevents.9.0.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\reportviewercore.netcore\\15.1.26\\reportviewercore.netcore.15.1.26.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.codedom\\9.0.0\\system.codedom.9.0.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.drawing.common\\9.0.0\\system.drawing.common.9.0.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.io.packaging\\9.0.0\\system.io.packaging.9.0.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.resources.extensions\\6.0.0\\system.resources.extensions.6.0.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.servicemodel.http\\8.1.0\\system.servicemodel.http.8.1.0.nupkg.sha512",
+    "C:\\Users\\Md. Samim Hossain\\.nuget\\packages\\system.servicemodel.primitives\\8.1.0\\system.servicemodel.primitives.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
